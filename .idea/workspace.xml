@@ -4,16 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="71a93d1f-8cab-48de-825c-d65ab04476ef" name="Changes" comment=".">
-      <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/.python-version" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/hi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/src/test_uv/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/uv.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-    </list>
+    <list default="true" id="71a93d1f-8cab-48de-825c-d65ab04476ef" name="Changes" comment="." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
