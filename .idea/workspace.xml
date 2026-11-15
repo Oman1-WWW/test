@@ -5,7 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="71a93d1f-8cab-48de-825c-d65ab04476ef" name="Changes" comment=".">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/.gitignore" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/.python-version" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/README.md" afterDir="false" />
@@ -13,8 +12,7 @@
       <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/pyproject.toml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/src/test_uv/__init__.py" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/27_09_2026/test_uv/uv.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04_10_2026/theory.py" beforeDir="false" afterPath="$PROJECT_DIR$/04_10_2026/theory.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -101,7 +99,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794128406350</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary=".">
+      <option name="closed" value="true" />
+      <created>1794731557058</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1794731557058</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
