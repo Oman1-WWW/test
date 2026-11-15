@@ -36,29 +36,32 @@ class User:
                 break
 
 class Balance:
-    def maining(self):
+    def menu_balance(self):
         global balance
         while True:
             choose = input("/ ---Youre balance (write your answer) \n | ---Balance \n | ---Maining \n | ---Exit \n ")
             match choose.lower():
 
+                    case 'exit':
+                        break
+
                     case "balance":
                         print(balance)
-
 
                     case "maining":
                         start_time = time()
                         while True:
                             finish_time = time()
-                                 if start_time-finish_time >= 5:
-                                    Mained = choice(maining)
-                                    balance =+ Mained
-                                    print('You mined ', Mained, ', now your balance is', balance)
-                                    finish = input(" Write 'Exit' for stopping maining \n")
-                                    if finish.lower() == "exit":
-                                        break
-                                    else:
-                                        pass
+                            if finish_time-start_time >= 5:
+                                Mained = choice(maining)
+                                start_time = time()
+                                balance += Mained
+                                print('You mined ', Mained, ', now your balance is', balance)
+                                finish = input(" Write 'Exit' for stopping maining \n")
+                                if finish.lower() == "exit":
+                                    break
+                                else:
+                                    continue
 
 
 
