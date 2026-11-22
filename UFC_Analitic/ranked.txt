@@ -1,0 +1,395 @@
+Flyweight Division:
+   Joshua Van:
+      Who: Champ
+      Striking Accuracy: 58%
+      Takedown Accuracy: 0%
+      Win Type: KO/TKO 50%; , Decision 39%; Submission 11%
+      Record: 18 2 0
+      Health: Elite
+      Boxing Skills: Master
+      Wrestling Skills: Normal
+      BJJ Skills: Normal
+      Defense Skills: Bad
+      Popular: 6/10
+      Last Fights: Van vs Pantoja; Van vs Taira; Pantoja1 vs Van1
+         Van vs Pantoja:
+            Win Type: Joshua Van - Decision
+            Total Strikes: 259 159
+            Takedowns: 0 5
+            Sig. Strikes: 181 147
+            Knockdowns: 1 0
+            Long: 5
+         Van vs Tatsuro Taira:
+            Win Type: Joshua Van - KO/TKO
+            Total Strikes: 190 100
+            Takedowns: 1 8
+            Sig. Strikes: 131 55
+            Knockdowns: 2 0 
+            Long: 4
+         Pantoja  vs Van:
+            Win Type: Joshua Van - KO/TKO
+            Total Strikes: 6 2
+            Takedowns: 0 0
+            Sig. Strikes: 6 2
+            Knockdowns: 0 0
+            Long: 1
+
+
+   Manel Kape:
+      Who: Contender
+      Striking Accuracy: 55%
+      Takedown Accuracy: 20%
+      Win Type: KO/TKO 65%; Submission 22%; Decision 13%
+      Record: 23 7 0
+      Health: Normal
+      Boxing Skills: Elite
+      Wrestling Skills: Normal
+      BJJ Skills: Normal
+      Defense Skills: Normal
+      Popular: 6/10
+      Last Fights: Kape vs Horiguchi; Kape vs Royval; Kape vs Almabayev
+         Kape vs Horiguchi:
+            Win Type: Manel Kape - KO/TKO
+            Total Strikes: 47 53
+            Takedowns: 0 2
+            Sig. Strikes: 19 27
+            Knockdowns: 1 0
+            Long: 3
+         Kape vs Royval:
+            Win Type: Manel Kape - KO/TKO
+            Total Strikes: 18 17
+            Takedowns: 0 0
+            Sig. Strikes: 17 17
+            Knockdowns: 1 0
+            Long: 1
+         Kape vs Almabayev:
+            Win Type: Manel Kape - KO/TKO
+            Total Strikes: 62 40
+            Takedowns: 0 0
+            Sig. Strikes: 61 40
+            Knockdowns: 0 0
+            Long: 3
+
+
+   Alexandre Pantoja:
+      Who: Former Champ
+      Striking Accuracy: 51%
+      Takedown Accuracy: 33%
+      Win Type: Submission 40%; Decision 33%; KO/TKO 27%
+      Record: 30 7 0
+      Health: Normal
+      Boxing Skills: Elite
+      Wrestling Skills: Elite
+      BJJ Skills: Master
+      Defense Skills: Normal
+      Popular: 8/10
+      Last Fights: Pantoja vs Van 2; Pantoja vs Van 1; Pantoja vs Kara-France
+         Pantoja vs Van 2:
+            Win Type: Joshua Van - Decision 
+            Total Strikes: 159 259
+            Takedowns: 5 0
+            Sig. Strikes: 147 181
+            Knockdowns: 0 1
+            Long: 5
+         Pantoja vs Van 1:
+            Win Type: Joshua Van - KO/TKO 
+            Total Strikes: 2 6
+            Takedowns: 0 0
+            Sig. Strikes: 2 6
+            Knockdowns: 0 0
+            Long: 1
+         Pantoja vs Kara-France:
+            Win Type: Alexandre Pantoja - Submission 
+            Total Strikes: 76 47
+            Takedowns: 3 0
+            Sig. Strikes: 42 38
+            Knockdowns: 0 0
+            Long: 3
+         
+
+   Brandon Royval:
+   Who: Contender
+   Striking Accuracy: 43%
+   Takedown Accuracy: 64%
+   Win Type: Submission 56%; KO/TKO 22%; Decision 22%
+   Record: 18 9 0
+   Health: Elite
+   Boxing Skills: Normal
+   Wrestling Skills: Normal
+   BJJ Skills: Elite
+   Defense Skills: Bad
+   Popular: 7/10
+   Last Fights: Royval vs Kavanagh; Royval vs Kape; Royval vs Van
+      Royval vs Kavanagh:
+         Win Type: Brandon Royval - Submission 
+         Total Strikes: 146 63
+         Takedowns: 3 1
+         Sig. Strikes: 84 56
+         Knockdowns: 0 1
+         Long: 3
+      Royval vs Kape:
+         Win Type: Manel Kape - KO/TKO 
+         Total Strikes: 17 18
+         Takedowns: 0 0
+         Sig. Strikes: 17 17
+         Knockdowns: 0 1
+         Long: 1
+      Royval vs Van:
+         Win Type: Joshua Van - Decision 
+         Total Strikes: 216 209
+         Takedowns: 0 0
+         Sig. Strikes: 215 204
+         Knockdowns: 0 1
+         Long: 3
+
+
+   Tatsuro Taira:
+      Who: Contender
+      Striking Accuracy: 54%
+      Takedown Accuracy: 43%
+      Win Type: Submission 44%; KO/TKO 33%; Decision 22%
+      Record: 18 2 0
+      Health: Normal
+      Boxing Skills: Normal
+      Wrestling Skills: Elite
+      BJJ Skills: Elite
+      Defense Skills: Bad
+      Popular: 6/10
+      Last Fights: Taira vs Van; Taira vs Moreno; Taira vs Park
+         Taira vs Van:
+            Win Type: Joshua Van - KO/TKO
+            Total Strikes: 100 190
+            Takedowns: 8 1
+            Sig. Strikes: 55 131
+            Knockdowns: 0 2
+            Long: 4
+         Taira vs Moreno:
+            Win Type: Tatsuro Taira - KO/TKO 
+            Total Strikes: 45 9
+            Takedowns: 1 0
+            Sig. Strikes: 28 9
+            Knockdowns: 0 0
+            Long: 2
+         Taira vs HyunSung Park:
+            Win Type: Tatsuro Taira - Submission 
+            Total Strikes: 13 15
+            Takedowns: 4 0
+            Sig. Strikes: 7 3
+            Knockdowns: 1 0
+            Long: 2
+
+
+   Lone'er Kavanagh:
+   Who: Contender
+   Striking Accuracy: 59%
+   Takedown Accuracy: 50%
+   Win Type: KO/TKO 45%; Decision 45%; Submission 9%  
+   Record: 11 2 0
+   Health: Normal
+   Boxing Skills: Normal
+   Wrestling Skills: Normal
+   BJJ Skills: Bad
+   Defense Skills: Normal
+   Popular: 5/10
+   Last Fights: Kavanagh vs Temirov; Kavanagh vs Royval; Kavanagh vs Moreno
+         Kavanagh vs Temirov:
+            Win Type: Lone'er Kavanagh - KO/TKO
+            Total Strikes: 23 18
+            Takedowns: 0 0
+            Sig. Strikes: 23 18
+            Knockdowns: 1 0
+            Long: 1
+         Kavanagh vs Royval:
+            Win Type: Brandon Royval - Submission
+            Total Strikes: 63 146
+            Takedowns: 1 3
+            Sig. Strikes: 56 84
+            Knockdowns: 1 0
+            Long: 3
+         Kavanagh vs Moreno:
+            Win Type: Lone'er Kavanagh - Decision
+            Total Strikes: 136 134
+            Takedowns: 0 0
+            Sig. Strikes: 97 79
+            Knockdowns: 0 0
+            Long: 5
+
+
+   Asu Almabayev:
+   Who: Rival
+   Striking Accuracy: 51%
+   Takedown Accuracy: 45%
+   Win Type: Decision 50%; , Submission 38%; KO/TKO 12%
+   Record: 24 3 0
+   Health: Elite
+   Boxing Skills: Normal
+   Wrestling Skills: Elite
+   BJJ Skills: Normal
+   Defense Skills: Normal
+   Popular: 6/10
+   Last Fights: Almabayev vs Perez; Almabayev vs Ochoa; Kape vs Almabayev
+      Almabayev vs Perez:
+         Win Type: Asu Almabayev - Submission
+         Total Strikes: 42 19
+         Takedowns: 4 0
+         Sig. Strikes: 25 14
+         Knockdowns: 0 0
+         Long: 3
+      Almabayev vs Ochoa:
+         Win Type: Asu Almabayev - Decision
+         Total Strikes: 88 41
+         Takedowns: 6 0
+         Sig. Strikes: 46 31
+         Knockdowns: 0 0
+         Long: 3
+      Kape vs Almabayev:
+         Win Type: Manel Kape - KO/TKO
+         Total Strikes: 26 79
+         Takedowns: 1 0
+         Sig. Strikes: 19 71
+         Knockdowns: 0 0
+         Long: 3    
+
+
+   Kyoji Horiguchi:
+      Who: Rival
+      Striking Accuracy: 47%
+      Takedown Accuracy: 40%
+      Win Type: KO/TKO 42%; , Decision 42%; Submission 16%
+      Record: 36 6 0
+      Health: 
+      Boxing Skills: Elite
+      Wrestling Skills: Master
+      BJJ Skills: Nomral
+      Defense Skills: Master
+      Popular: 8/10
+      Last Fights: Kape vs Horiguchi; Horiguchi vs Albazi; Horiguchi vs Ulanbekov
+         Kape vs Horiguchi:
+            Win Type: Manel Kape - KO/TKO
+            Total Strikes: 53 47
+            Takedowns: 2 0
+            Sig. Strikes: 27 19
+            Knockdowns: 0 1
+            Long: 3
+         Horiguchi vs Albazi:
+            Win Type: Kyoji Horiguchi - Decision
+            Total Strikes: 94 42
+            Takedowns: 3 1
+            Sig. Strikes: 71 33
+            Knockdowns: 0 0
+            Long: 3
+         Horiguchi vs Ulanbekov:
+            Win Type: Kyoji Horiguchi - Submission
+            Total Strikes: 61 38
+            Takedowns: 2 2
+            Sig. Strikes: 44 29
+            Knockdowns: 1 0
+            Long: 3
+
+
+   Amir Albazi:
+      Who: Rival
+      Striking Accuracy: 33%
+      Takedown Accuracy: 25%
+      Win Type: Submission 53%; , Decision 29%; KO/TKO 18%
+      Record: 17 3 0
+      Health: Normal
+      Boxing Skills: Normal
+      Wrestling Skills: Elite
+      BJJ Skills: Elite
+      Defense Skills: Normal
+      Popular: 5/10
+      Last Fights: Horiguchi vs Albazi; Moreno vs Albazi; Kara-France vs Albazi
+         Horiguchi vs Albazi:
+            Win Type: Kyoji Horiguchi - Decision
+            Total Strikes: 42 94
+            Takedowns: 1 3
+            Sig. Strikes: 33 71
+            Knockdowns: 0 0
+            Long: 3
+         Moreno vs Albazi:
+            Win Type: Brandon Moreno - Decision
+            Total Strikes: 68 134
+            Takedowns: 0 2
+            Sig. Strikes: 59 118
+            Knockdowns: 0 0
+            Long: 5
+         Kara-France vs Albazi:
+            Win Type: Amir Albazi - Decision
+            Total Strikes: 65 112
+            Takedowns: 1 0
+            Sig. Strikes: 47 99
+            Knockdowns: 0 0
+            Long: 5
+
+
+   Brandon Moreno:
+      Who: Contender
+      Striking Accuracy: 43%
+      Takedown Accuracy: 41%
+      Win Type: Submission 46%; Decision 33%; KO/TKO 21%
+      Record: 24 10 2
+      Health: Bad
+      Boxing Skills: Elite
+      Wrestling Skills: Elite
+      BJJ Skills: Master
+      Defense Skills: Normal
+      Popular: 9/10
+      Last Fights: Moreno vs Morales; Taira vs Moreno; Moreno vs Kavanagh
+         Moreno vs Morales:
+            Win Type: Brandon Moreno - Decision
+            Total Strikes: 71 77
+            Takedowns: 2 1
+            Sig. Strikes: 67 71
+            Knockdowns: 0 0
+            Long: 3
+         Taira vs Moreno:
+            Win Type: Tatsuro Taira - KO/TKO
+            Total Strikes: 12 54
+            Takedowns: 0 2
+            Sig. Strikes: 9 31
+            Knockdowns: 0 0
+            Long: 2
+         Moreno vs Kavanagh:
+            Win Type: Lone'er Kavanagh - Decision
+            Total Strikes: 95 112
+            Takedowns: 1 2
+            Sig. Strikes: 81 98
+            Knockdowns: 0 0
+            Long: 5
+
+
+   Amazan Temirov:
+   Who: Rival
+   Striking Accuracy: 41%
+   Takedown Accuracy: 50%
+   Win Type: KO/TKO 60%; , Decision 35%; Submission 5%
+   Record: 20 4 0
+   Health: Nomral
+   Boxing Skills: Normal
+   Wrestling Skills: Normal
+   BJJ Skills: Bad
+   Defense Skills: Normal
+   Popular: 5/10
+   Last Fights: Kavanagh vs Temirov; Temirov vs Erceg; Temirov vs Johnson
+      Kavanagh vs Temirov:
+         Win Type: Lone'er Kavanagh - KO/TKO
+         Total Strikes: 18 23
+         Takedowns: 0 0
+         Sig. Strikes: 18 23
+         Knockdowns: 0 1
+         Long: 1
+      Temirov vs Erceg:
+         Win Type: Ramazan Temirov - KO/TKO
+         Total Strikes: 31 14
+         Takedowns: 0 0
+         Sig. Strikes: 29 12
+         Knockdowns: 2 0
+         Long: 1
+      Temirov vs Johnson:
+         Win Type: Ramazan Temirov - Decision
+         Total Strikes: 82 69
+         Takedowns: 1 0
+         Sig. Strikes: 76 64
+         Knockdowns: 0 0
+         Long: 3
