@@ -1,6 +1,3 @@
-import json
-from tabnanny import check
-
 from selenium import webdriver
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.common.by import By
@@ -8,12 +5,10 @@ from selenium.webdriver.common.by import By
 
 
 
-url = 'https://www.ufc.com/athlete/justin-gaethje'
-
-
-driver = webdriver.Chrome()
-driver.get(url)
-
+urls = ['https://www.ufc.com/athlete/justin-gaethje',
+        'https://www.ufc.com/athlete/alex-pereira',
+        'https://www.ufc.com/athlete/alexander-volkanovski',
+        'https://www.ufc.com/athlete/sean-strickland']
 
 
 def check(t):
@@ -21,6 +16,26 @@ def check(t):
         return 0
     else:
         return t
+
+
+driver = webdriver.Chrome()
+
+
+def safe_get(xpath, default="Нет данных", no_spaces=False):
+    try:
+        text = driver.find_element(By.XPATH, xpath).text.strip()
+        if not text:
+            return default
+        return ''.join(text.split()) if no_spaces else text.title()
+    except NoSuchElementException:
+        return default
+
+
+
+for url in urls:
+    driver.get(url)
+
+
 
 
 
@@ -44,6 +59,8 @@ fighter_data['Takedowns Defense'] = ''.join(check(driver.find_element(By.XPATH, 
 fighter_data['Average fight time '] = check(driver.find_element(By.XPATH, '//*[@id="athlete-stats"]/div/div/div[2]/div[5]/div/div[3]/div[2]/div[1]').text.title()) # Cреднее время боя
 fighter_data['Knockdown Average '] = check(driver.find_element(By.XPATH, '//*[@id="athlete-stats"]/div/div/div[2]/div[5]/div/div[3]/div[1]/div[1]').text.title()) # Нокдауны колво
 
+fighter_slug = url.strip('/').split('/')[-1]
+filename = f"{fighter_slug.replace('-', '_')}.json"
 
 
 with open("example.json", 'w') as f:
